@@ -1,5 +1,7 @@
 # santycharts
 
+Published from the [**santyCharts** repository](https://github.com/ChintuSanty/santyCharts) on GitHub.
+
 Production-oriented React chart primitives: **SVG-first** drawing, **Canvas** for dense series, pluggable overlays (tooltip, legends), accessibility-minded defaults, and **TypeScript** throughout. Ships **line, area, scatter/bubble, vertical & horizontal bar, and pie/donut** components. Compared to imperative **D3** or config-driven **Chart.js**, you stay in React trees with explicit **`xKey` / `yKey` (and similar) mappings** instead of assembling selections or battling global chart instances.
 
 ```bash
