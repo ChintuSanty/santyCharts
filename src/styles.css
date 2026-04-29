@@ -1,0 +1,9 @@
+.santycharts-chart-frame:focus-within .santycharts-pointer-fence {
+  outline: 2px solid color-mix(in srgb, #0369a1 55%, transparent);
+  outline-offset: 2px;
+}
+
+.santycharts-tooltip-html,
+.santycharts-tooltip-html ~ * {
+  font-family: inherit;
+}
